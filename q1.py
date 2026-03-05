@@ -1,5 +1,4 @@
-# @here Here are your project questions and your assigned groups. I will be creating a channel for each groups so that you can communicate and start collaborating. Your final presentations will be on March 14 where each group will demo their solutions. If you have not been assigned to a group, reach out to me ASAP and I will get you added to one of the groups. Happy Collaborating!
-
+# @here Here are your project questions and your assigned groups. 
 #  1)    Build a program that:
 #  •    Displays a list of snacks and drinks with item numbers and prices. 
 #  •    Ask the user to choose items by number in a loop.
